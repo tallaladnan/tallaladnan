@@ -9,7 +9,6 @@ With four years of experience in accounting, I've moved into Python development 
 Currently building **BitForge Labs** and hunting bugs on **HackerOne** and **Bugcrowd**.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin)](https://linkedin.com/in/tallaladnan)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-black?logo=github)](https://github.com/tallaladnan)
 [![HackerOne](https://img.shields.io/badge/HackerOne-Bug%20Hunter-orange?logo=hackerone)](https://hackerone.com/tallaladnan)
 [![Bugcrowd](https://img.shields.io/badge/Bugcrowd-Researcher-yellow)](https://bugcrowd.com/tallaladnan)
 
