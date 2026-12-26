@@ -40,11 +40,12 @@ Currently building **BitForge Labs** and hunting bugs on **HackerOne** and **Bug
 
 | Project | Description | Technologies |
 |---|---|---|
-| **gulf-price-intel** | UAE hypermarket price intelligence desktop application | FastAPI, Apify, SQLite, pywebview |
-| **document-automation-toolkit** | PDF/OCR extraction into Excel and Google Sheets | Python, OCR |
-| **secureshare** | End-to-end encrypted file sharing | FastAPI, WebRTC, X25519, AES-GCM |
-| **recon-orchestra** | GUI for bug bounty reconnaissance workflows | Python |
-| **prompt-extract** | Prompt-based AI web extraction API | Python, APIs |
+| [gulf-price-intel](https://github.com/tallaladnan/gulf-price-intel) | UAE hypermarket price intelligence desktop application | FastAPI, Apify, SQLite, pywebview |
+| [document-automation-toolkit](https://github.com/tallaladnan/document-automation-toolkit) | PDF/OCR extraction into Excel and Google Sheets | Python, OCR |
+| [secureshare](https://github.com/tallaladnan/secureshare) | P2P file sharing; X25519/AES-GCM encryption wiring in progress | FastAPI, WebRTC, Docker |
+| [recon-orchestra](https://github.com/tallaladnan/recon-orchestra) | 9-phase GUI for bug bounty reconnaissance workflows (authorised testing only) | Python, CustomTkinter |
+| [prompt-extract](https://github.com/tallaladnan/prompt-extract) | Prompt-based AI web extraction API | Python, FastAPI, APIs |
+| [groic-sync](https://github.com/tallaladnan/groic-sync) | Real-time synchronized music listening rooms | Flask, SocketIO, YouTube |
 
 ---
 
@@ -65,7 +66,7 @@ Currently building **BitForge Labs** and hunting bugs on **HackerOne** and **Bug
 
 ## Currently
 
-Building BitForge Labs. Open to Python developer roles and freelance automation/scraping projects
+Building BitForge Labs. Open to Python developer roles and freelance automation/scraping projects.
 
 ---
 
